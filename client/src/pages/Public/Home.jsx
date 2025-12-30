@@ -1,8 +1,8 @@
-export default function Hero() {
+export default function Home() {
   return (
     <section
       id="home"
-      className="relative min-h-screen pt-20 scroll-mt-20 flex items-center justify-center"
+      className="relative min-h-screen flex items-center justify-center"
     >
       {/* Background Image */}
       <div
@@ -19,9 +19,9 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 text-center text-white">
         
+        {/* UPDATED HEADING */}
         <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold leading-tight mb-6">
-          Slow & Steady{" "}
-          <span className="text-indigo-300">Leads to Success</span>
+          Slow & Steady <span className="text-indigo-300">Leads to Success</span>
         </h1>
 
         <p className="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-gray-200 mb-10">
@@ -46,8 +46,8 @@ export default function Hero() {
           </a>
         </div>
 
-        {/* Stats */}
-        <div className="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8">
+        {/* Stats Section */}
+        <div className="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 text-center">
           <div>
             <h3 className="text-2xl sm:text-3xl font-bold text-indigo-300">50+</h3>
             <p className="text-gray-200">Professional Courses</p>
@@ -61,7 +61,6 @@ export default function Hero() {
             <p className="text-gray-200">Career Focused</p>
           </div>
         </div>
-
       </div>
     </section>
   );
