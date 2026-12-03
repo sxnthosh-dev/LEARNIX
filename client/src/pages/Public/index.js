@@ -1,9 +1,0 @@
-export { default as Home } from './Home';
-export { default as Courses } from './Courses';
-export { default as Contact } from './Contact';
-export { default as CourseDetails } from './CourseDetails';
-export { default as Cart } from './Cart';
-export { default as Payment } from './Payment';
-export { default as PaymentSuccess } from './PaymentSuccess';
-export { default as Profile } from './Profile';
-export { default as VerifyEmail } from './VerifyEmail';
